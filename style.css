@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(0, 0, 0);
+} 
+.shape-contain{
+    margin-top: 60px;
+    background: transparent;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(255, 254, 254, 0.782);
+}
+.output{
+   margin: 10px 0px 35px 0px;
+}
+.output input{
+    width: 100%;
+    height: 60px;
+    background: none;
+    border: 1px solid white;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    padding-left: 8px;
+}
+ .buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+ }
+ .buttons button{
+    padding: 10px;
+    background: transparent;
+    border: 0px 10px 10px 0px;
+    border-radius: 10px;
+    font-size: 25px;
+    color: white;
+    cursor: pointer;
+    box-shadow: -2px -2px 7px rgb(91, 91, 91);
+ }
+.buttons .operators{
+color: #0ef;
+}
+.buttons .operate span{
+    display: flex;
+    align-items: center;
+    width: 22px;
+    height: 20px;
+    border: 2px solid #0ef;
+    border-left-color: transparent;
+    margin-left: 10px;
+}
+
+
